@@ -1,0 +1,6 @@
+.env
+.agents/mcp_config.json
+.streamlit/secrets.toml
+__pycache__/
+*.py[cod]
+data/snapshot.json
